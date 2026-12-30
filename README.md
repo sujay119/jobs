@@ -4,12 +4,13 @@ A daily-updated list of fresher-level roles Sujay is tracking at hiring startups
 
 Fresher level means intern, graduate, junior, early-career, entry-level or apprentice openings, plus roles that state no more than about three years. Manager, lead, co-founder, CTO, AVP and senior titles are left out.
 
-Latest day: **2026-12-29** — 3 new roles added — [daily/2026-12-29.md](daily/2026-12-29.md)
+Latest day: **2026-12-30** — 2 new roles added — [daily/2026-12-30.md](daily/2026-12-30.md)
 
 ## Days
 
 | Date | New roles | Dropped as closed | List |
 | --- | --- | --- | --- |
+| 2026-12-30 | 2 | not checked | [daily/2026-12-30.md](daily/2026-12-30.md) |
 | 2026-12-29 | 3 | not checked | [daily/2026-12-29.md](daily/2026-12-29.md) |
 | 2026-12-28 | 324 | not checked | [daily/2026-12-28.md](daily/2026-12-28.md) |
 | 2026-12-27 | 13 | not checked | [daily/2026-12-27.md](daily/2026-12-27.md) |
